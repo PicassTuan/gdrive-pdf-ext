@@ -1,7 +1,7 @@
 # 📄 View Only → PDF Dowloader
 
-![Downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/gdrive-blob-to-pdf/total?style=flat-square&color=blue)
-![Release](https://img.shields.io/github/v/release/YOUR_USERNAME/gdrive-blob-to-pdf?style=flat-square&color=green)
+![Downloads](https://img.shields.io/github/downloads/PicassTuan/gdrive-pdf-ext/total?style=flat-square&color=blue)
+![Release](https://img.shields.io/github/v/release/PicassTuan/gdrive-pdf-ext?style=flat-square&color=green)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-orange?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
 

@@ -1,13 +1,11 @@
-# 📄 Drive Blob → PDF
+# 📄 View Only → PDF Dowloader
 
-![Downloads](https://img.shields.io/github/downloads/PicassTuan/gdrive-pdf-ext/total?style=flat-square&color=blue)
-![Release](https://img.shields.io/github/v/release/PicassTuan/gdrive-pdf-extf?style=flat-square&color=green)
+![Downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/gdrive-blob-to-pdf/total?style=flat-square&color=blue)
+![Release](https://img.shields.io/github/v/release/YOUR_USERNAME/gdrive-blob-to-pdf?style=flat-square&color=green)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-orange?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
 
-Extension giúp **gom các trang đang hiển thị trong trình xem Google Drive thành một file PDF chỉ bằng một cú click**. Không cần mở F12, không cần dán dòng lệnh vào Console nữa.
-
-Hoạt động bằng cách tự phóng to trang, lăn nhanh tới cuối để Drive tải đủ các trang, thu các ảnh `blob:` của trình xem rồi ghép thành PDF ngay trên trình duyệt của bạn.
+Extension giúp **gom các trang đang hiển thị trong trình xem Google Drive thành một file PDF sau đó tải về**.
 
 ---
 
@@ -30,8 +28,6 @@ Hoạt động bằng cách tự phóng to trang, lăn nhanh tới cuối để 
 👉 **[Tải bản mới nhất (`gdrive-pdf-ext.zip`)](https://github.com/YOUR_USERNAME/gdrive-blob-to-pdf/releases/latest/download/gdrive-pdf-ext.zip)**
 
 Hoặc xem danh sách tất cả phiên bản tại trang **[Releases](https://github.com/YOUR_USERNAME/gdrive-blob-to-pdf/releases/latest)**.
-
-> **Lưu ý:** Tải trực tiếp file `gdrive-pdf-ext.zip` ở link trên thay vì tải `Source code`.
 
 ---
 
@@ -117,6 +113,8 @@ Giảm `ZOOM_CLICKS` xuống 2–3. Càng zoom nhiều, mỗi trang càng lớn.
 
 ---
 
-## 📄 Giấy phép
+## 💸 DONATE
 
-Phát hành theo giấy phép [MIT](LICENSE).
+- **Ngân hàng:** MB Bank
+- **Chủ tài khoản:** PHAM MANH TUAN
+- **STK:** 8701012008
